@@ -10,13 +10,13 @@
 
 Сейчас доступна бета-версия для Android:
 
-[**Скачать «Хаос по местам» 1.0.0-beta.1 (build 40)**](https://github.com/NoveltiL/haospomestam-releases/releases/download/v1.0.0-beta.1%2B40/haos-po-mestam_1.0.0-beta.1%2B40.apk)
+[**Скачать «Хаос по местам» 1.0.0-beta.1 (build 41)**](https://github.com/NoveltiL/haospomestam-releases/releases/download/v1.0.0-beta.1%2B41/haos-po-mestam_1.0.0-beta.1%2B41.apk)
 
 Перед обновлением создай резервную копию задач в «Настройках» → «Безопасность данных» → «Создать копию» и сохрани файл вне приложения.
 
 Контрольная сумма файла:
 
-[Посмотреть SHA256SUMS.txt](https://github.com/NoveltiL/haospomestam-releases/releases/download/v1.0.0-beta.1%2B40/SHA256SUMS.txt)
+[Посмотреть SHA256SUMS.txt](https://github.com/NoveltiL/haospomestam-releases/releases/download/v1.0.0-beta.1%2B41/SHA256SUMS.txt)
 
 
 ## Как это работает
@@ -124,7 +124,7 @@ https://github.com/user-attachments/assets/78e617f8-cec4-4c22-aaac-9b103eb53c97
 
 ## Установка
 
-1. Скачай APK по ссылке выше или из раздела **Assets** последнего релиза. [**Перейти к файлам релиза в разделе Assets**](https://github.com/NoveltiL/haospomestam-releases/releases/tag/v1.0.0-beta.1%2B40#release-assets)
+1. Скачай APK по ссылке выше или из раздела **Assets** последнего релиза. [**Перейти к файлам релиза в разделе Assets**](https://github.com/NoveltiL/haospomestam-releases/releases/tag/v1.0.0-beta.1%2B41#release-assets)
 2. Открой загруженный файл на Android-устройстве.
 3. Если система попросит разрешение на установку из браузера или файлового менеджера, предоставь его для выбранного приложения.
 4. Подтверди установку.
@@ -135,7 +135,7 @@ https://github.com/user-attachments/assets/78e617f8-cec4-4c22-aaac-9b103eb53c97
 
 - Android 7.0 или новее — заявленное минимальное требование сборки.
 - Ранее опубликованные beta-сборки вручную проверялись на реальных устройствах: Samsung Galaxy Note10+ с Android 12; Samsung S7 Edge с Android 8, Vivo X300 с Android 16.
-- Обновление beta.39 → beta.40 поверх установленного приложения проверено с сохранением демонстрационных задач на изолированном AVD с Android 15 / API 35. Это проверка одного сценария, а не всех Android-устройств.
+- Обновление beta.40 → beta.41 поверх установленного приложения проверено с сохранением демонстрационных задач на изолированном AVD с Android 15 / API 35. Это проверка одного сценария, а не всех Android-устройств.
 - Отдельное тестирование на Android 7.0 / API 24 пока не выполнялось.
 
 Приложение находится на стадии бета-тестирования и может содержать ошибки. Перед обновлением сохрани актуальную резервную копию данных.
